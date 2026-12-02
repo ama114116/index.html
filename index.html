@@ -146,7 +146,7 @@ function loginView(){let sv={};try{sv=JSON.parse(localStorage.getItem("sel_me")|
   try{const r=await api({a:"get",sid:v.sid});
    if(r.row){me=fromRow(r.row)}else{me={...v,status:"playing",answers:[],alloc:DEF(),startedAt:Date.now()};if(!(await saveRow()))throw 0}
    route()}catch(e){m.textContent="連線失敗,請檢查網路後再試。";go.disabled=false}}}},"開始");
- mount(head(),h("div",{cls:"card"},h("h2",null,"先認識一下你"),h("label",null,"系所"),d,h("label",null,"學號"),s,h("label",null,"姓名或暱稱"),n,h("p",{cls:"note"},"這份測驗不是成績。老師只會看到你是否完成與你的類型,用來設計更貼近大家的活動。若中途離開,用同一個學號登入就能接續。"),m,go))}
+mount(head(),h("div",{cls:"card"},h("h2",null,"🌈 嗨嗨,歡迎來到平行宇宙!"),h("p",null,"大一生活常常會遇到小岔路:幫還是不幫?去還是不去?累了要不要說?這個小測驗會用 6 段聊天情境,加上 1 個「能量分配」,看看平常的你會怎麼選~"),h("p",null,"我們把大家分成 4 種可愛的類型,看看你這次比較像哪一種:"),h("p",null,"🪨 穩穩錨定型:先顧好自己的節奏,再決定力氣放哪裡"),h("p",null,"🧭 關係探險型:為了人與機會,願意往前走一步"),h("p",null,"⚖️ 折衷調度型:最會找大家都過得去的平衡點"),h("p",null,"🏔️ 責任扛起型:先看見別人的需要,承諾放第一"),h("h2",null,"🎯 為什麼要做這個測驗?"),h("p",null,"想更了解大家在大一遇到人際、課業、休息與責任的拉扯時,習慣怎麼處理。老師會依照大家的狀況,設計更貼近你們的活動與討論。"),h("p",{cls:"note"},"✨ 沒有對錯、沒有分數,每種類型都有自己的厲害之處。放輕鬆,用平常聊天的口氣選就好囉!")),h("div",{cls:"card"},h("h2",null,"先認識一下你"),h("label",null,"系所"),d,h("label",null,"學號"),s,h("label",null,"姓名或暱稱"),n,h("p",{cls:"note"},"這份測驗不是成績。老師只會看到你是否完成與你的類型,用來設計更貼近大家的活動。若中途離開,用同一個學號登入就能接續。"),m,go))}
 let gen=0;
 function quizView(){const q=QS[qi],g=++gen;
  const feed=h("div",{cls:"feed"}),reps=h("div",{cls:"replies"});
